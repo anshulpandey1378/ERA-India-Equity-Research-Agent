@@ -1,0 +1,21 @@
+{
+  "source": "Company annual report segment disclosure",
+  "segments": [
+    {
+      "name": "Example Segment A",
+      "sector": "retail",
+      "revenue": null,
+      "ebitda": null,
+      "ebitda_margin": null,
+      "peer_multiple": null
+    },
+    {
+      "name": "Example Segment B",
+      "sector": "telecom",
+      "revenue": null,
+      "ebitda": null,
+      "ebitda_margin": null,
+      "peer_multiple": null
+    }
+  ]
+}

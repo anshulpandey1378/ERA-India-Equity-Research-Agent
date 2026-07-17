@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: era-india-equity-report-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: ERA_DEMO_MODE
+        value: "true"
+      - key: ERA_DEMO_DAILY_LIMIT
+        value: "10"
+      - key: ERA_DEMO_MAX_CONCURRENT
+        value: "1"
+      - key: FMP_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_BASE_URL
+        sync: false
+      - key: OPENAI_MODEL_NAME
+        sync: false

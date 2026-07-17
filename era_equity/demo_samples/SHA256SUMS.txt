@@ -1,0 +1,2 @@
+da2f5367cec55a1387a31b6337678a8575165dee2f4488f5a58b80d5bc47a861  era_equity/demo_samples/RELIANCE.NS/report/Professional_Equity_Report_RELIANCE.NS.html
+d4b70ed7ceeaf30c24978e94937529a253da69519abb73a5648cb041d2002aff  era_equity/demo_samples/RELIANCE.NS/report/Professional_Equity_Report_RELIANCE.NS.pdf
